@@ -1,0 +1,66 @@
+# ----------------------------
+# Laravel / PHP
+# ----------------------------
+/vendor/
+/node_modules/
+.env
+.env.*.local
+.env.backup
+.env.production
+.phpunit.result.cache
+.phpactor.json
+/storage/*.key
+/storage/debugbar/*
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+/bootstrap/cache/*.php
+
+# ----------------------------
+# Node / Vite
+# ----------------------------
+/public/build/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+/public/hot
+/node_modules
+vite.config.js
+
+# ----------------------------
+# Docker
+# ----------------------------
+/docker/nginx/certs/*
+!/docker/nginx/certs/.gitkeep
+/docker/php/.env
+/docker/node/.env
+docker-compose.override.yml
+.docker
+*.log
+
+# ----------------------------
+# IDE / Editor
+# ----------------------------
+.idea/
+.vscode/
+.fleet/
+/.nova/
+.zed/
+*.sublime-workspace
+*.sublime-project
+*.phpstorm.meta.php
+
+# ----------------------------
+# OS / System
+# ----------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ----------------------------
+# Homestead
+# ----------------------------
+Homestead.json
+Homestead.yaml
