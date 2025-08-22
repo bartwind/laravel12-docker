@@ -1,15 +1,15 @@
 import { defineConfig } from 'vite';
 import laravel from 'laravel-vite-plugin';
 import tailwindcss from '@tailwindcss/vite';
-import fs from 'fs';
 
 export default defineConfig({
     server: {
-        host: true,
+        host: 'localhost',
         port: 5173,
-        https: {
-            key: fs.readFileSync('/etc/nginx/certs/your.local-key.pem'),
-            cert: fs.readFileSync('/etc/nginx/certs/your.local.pem'),
+        https: false,
+        hmr: {
+            host: 'localhost',
+            protocol: 'ws',
         },
     },
     plugins: [
